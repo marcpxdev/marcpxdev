@@ -9,7 +9,7 @@
   @keyframes fadein { to { opacity: 1; } }
   .label { fill: #ffffff; font-size: 14px; font-weight: 600; }
   .level { fill: #ffffff; font-size: 24px; font-weight: 800; }
-  .ring { stroke-dasharray: 251.33; stroke-dashoffset: 170.31;
+  .ring { stroke-dasharray: 251.33; stroke-dashoffset: 168.72;
            animation: ringfill 1s ease-out forwards; }
   @keyframes ringfill { from { stroke-dashoffset: 251.33; } }
   @media (prefers-reduced-motion: reduce) {
